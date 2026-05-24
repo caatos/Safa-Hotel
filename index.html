@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safa Hotel</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Safa Hotel</div>
+
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#restaurant">Restaurant</a>
+      <a href="#booking">Booking</a>
+      <a href="#contact">Contact</a>
+      <a href="#booking" class="book-btn">Book Now</a>
+    </nav>
+
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Experience Luxury & Comfort at Safa Hotel</h1>
+      <p>
+        Discover world-class hospitality, elegant rooms,
+        and unforgettable dining experiences.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#booking" class="btn">Book Your Stay</a>
+        <a href="#rooms" class="btn secondary">Explore Rooms</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section class="rooms" id="rooms">
+    <h2>Luxury Rooms</h2>
+
+    <div class="room-grid">
+
+      <div class="room-card">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="">
+        <h3>Deluxe Room</h3>
+        <p>Elegant comfort with premium amenities.</p>
+        <span>$120 / night</span>
+        <button>Book</button>
+      </div>
+
+      <div class="room-card">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" alt="">
+        <h3>Executive Suite</h3>
+        <p>Luxury suite with panoramic views.</p>
+        <span>$220 / night</span>
+        <button>Book</button>
+      </div>
+
+      <div class="room-card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="">
+        <h3>Family Room</h3>
+        <p>Perfect for family comfort and relaxation.</p>
+        <span>$180 / night</span>
+        <button>Book</button>
+      </div>
+
+      <div class="room-card">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" alt="">
+        <h3>Presidential Suite</h3>
+        <p>Ultimate luxury and private elegance.</p>
+        <span>$450 / night</span>
+        <button>Book</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Restaurant -->
+  <section class="restaurant" id="restaurant">
+    <div class="restaurant-image">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de" alt="">
+    </div>
+
+    <div class="restaurant-text">
+      <h2>Luxury Dining Experience</h2>
+      <p>
+        Enjoy premium international cuisine crafted
+        by our expert chefs.
+      </p>
+      <a href="#" class="btn">View Menu</a>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="booking" id="booking">
+    <h2>Book Your Stay</h2>
+
+    <form id="bookingForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="tel" placeholder="Phone Number" required>
+
+      <input type="date" required>
+      <input type="date" required>
+
+      <select required>
+        <option>Room Type</option>
+        <option>Deluxe Room</option>
+        <option>Executive Suite</option>
+        <option>Family Room</option>
+        <option>Presidential Suite</option>
+      </select>
+
+      <input type="number" placeholder="Guests" required>
+
+      <button type="submit" class="btn">
+        Book Now
+      </button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <p><i class="fas fa-map-marker-alt"></i> Garowe, Somalia</p>
+    <p><i class="fas fa-phone"></i> +252 907 518 382</p>
+    <p><i class="fas fa-envelope"></i> info@safahotel.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Safa Hotel. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
